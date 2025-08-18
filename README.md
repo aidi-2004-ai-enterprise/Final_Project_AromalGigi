@@ -1,7 +1,7 @@
 # Cloud Composer ML Pipeline
 
 This project implements a **machine learning pipeline** using **Google Cloud Composer (Airflow 2.x)**.  
-The pipeline extracts data from BigQuery, trains a machine learning model, saves artifacts to Cloud Storage, and sends a notification when training is complete.
+The pipeline extracts data from BigQuery, trains a machine learning model, saves artifacts to Cloud Storage.
 
 
 ##  Pipeline Overview
