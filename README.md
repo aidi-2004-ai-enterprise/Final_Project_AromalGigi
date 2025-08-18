@@ -24,6 +24,16 @@ The pipeline extracts data from BigQuery, trains a machine learning model, saves
    - (Optional) Sends an **email notification** using Airflow’s `EmailOperator` once SMTP is configured
 
 ---
+##  Model Choice
+
+I used **two versions** to show iteration from a minimal baseline to a practical improvement.
+
+###  RandomForest Regressor 
+- **Why:** non‑linear ensemble handles interactions better than linear.
+- **Features:** `hour`, `day_of_week`, `month`, `is_weekend`.
+- **Extras:** log‑transform the target (`duration`) during training; **versioned artifacts** in GCS:
+  - `models/{run_id}/model.pkl` and `models/latest.pkl`
+  - `metrics/{run_id}/metrics.json` and `metrics/latest.json`
 
 ##  Environment Setup
 
